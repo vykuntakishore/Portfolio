@@ -10,8 +10,8 @@ import {
 
 const highlights = [
   {
-    title: "Nearly 2 Years",
-    subtitle: "Data Engineering Experience",
+    title: "3+ Years",
+    subtitle: "Data Engineering & Analytics",
     icon: Database,
     accent:
       "border-cyan-400/20 bg-cyan-400/[0.05] text-cyan-300",
@@ -19,8 +19,8 @@ const highlights = [
       "hover:border-cyan-400/30 hover:shadow-[0_15px_50px_rgba(34,211,238,0.06)]",
   },
   {
-    title: "Snowflake + dbt",
-    subtitle: "Cloud Data Warehousing",
+    title: "Databricks + PySpark",
+    subtitle: "Lakehouse Engineering",
     icon: Workflow,
     accent:
       "border-blue-400/20 bg-blue-400/[0.05] text-blue-300",
@@ -28,8 +28,8 @@ const highlights = [
       "hover:border-blue-400/30 hover:shadow-[0_15px_50px_rgba(59,130,246,0.06)]",
   },
   {
-    title: "AWS + DataStage",
-    subtitle: "Enterprise Data Integration",
+    title: "Azure + Delta Lake",
+    subtitle: "Cloud Data Platforms",
     icon: Cloud,
     accent:
       "border-purple-400/20 bg-purple-400/[0.05] text-purple-300",
@@ -37,8 +37,8 @@ const highlights = [
       "hover:border-purple-400/30 hover:shadow-[0_15px_50px_rgba(168,85,247,0.06)]",
   },
   {
-    title: "SQL + Python",
-    subtitle: "Data Processing & Analytics",
+    title: "Power BI + SQL",
+    subtitle: "Analytics & Reporting",
     icon: BarChart3,
     accent:
       "border-emerald-400/20 bg-emerald-400/[0.05] text-emerald-300",
@@ -83,7 +83,7 @@ export default function About() {
           {/* Left */}
           <div className="min-w-0">
             <h2 className="w-full max-w-xl break-words text-3xl font-bold leading-tight text-white md:text-5xl">
-              Building reliable data pipelines from ingestion to analytics.
+              Building reliable data platforms for analytics, reporting, and AI.
             </h2>
 
             <div className="mt-7 h-px w-24 bg-gradient-to-r from-cyan-400/70 via-blue-400/40 to-transparent" />
@@ -93,25 +93,23 @@ export default function About() {
           <div className="min-w-0 space-y-6 text-base leading-8 text-zinc-400 md:text-lg">
 
             <p>
-              I&apos;m a Data Engineer with nearly 2 years of Data Engineering
-              experience, along with a prior Data Analyst internship. I focus on
-              building enterprise-scale ETL/ELT pipelines that move data from
-              on-premises systems into AWS S3 and Snowflake for regulatory,
-              analytical, and business reporting.
+              I&apos;m a Data Engineer with 3+ years of experience across
+              data engineering and analytics, building reliable pipelines
+              and lakehouse solutions with Databricks, PySpark, Delta Lake,
+              and Azure.
             </p>
 
             <p>
-              My hands-on experience includes Snowflake, dbt Core, IBM
-              DataStage, SQL, Python, Medallion Architecture, incremental
-              processing, data modeling, CI/CD, and governance controls such
-              as RBAC, RLAC, secure views, and masking policies.
+              My work includes Medallion Architecture, incremental processing,
+              Delta MERGE, data quality testing, CI/CD, and reusable data
+              pipelines that transform enterprise data into trusted datasets
+              for analytics and AI/ML teams.
             </p>
 
             <p>
-              My Data Analyst background adds an analytics perspective through
-              SQL, Python, Excel, Power BI, data profiling, and quality
-              validation, helping me design data solutions that are both
-              reliable for engineering teams and useful for business users.
+              I also bring a strong analytics background through SQL,
+              Power BI, DAX, and dashboard development, so I design data
+              platforms with the downstream user in mind, not just the pipeline.
             </p>
 
           </div>

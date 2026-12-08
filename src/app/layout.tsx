@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Vykunta Kishore | Data Engineer & Data Analyst",
+  title: "Vykunta Kishore | Data Engineer",
   description:
-    "Portfolio of Vykunta Kishore, a Data Engineer and Data Analyst with experience in Snowflake, Databricks, AWS, dbt, PySpark, SQL, Python, ETL/ELT, data modeling, analytics, and cloud data platforms.",
+    "Portfolio of Vykunta Kishore, a Data Engineer with 3+ years of experience across Databricks, PySpark, Delta Lake, Azure, SQL, Python, ETL/ELT, lakehouse engineering, analytics, data quality, and AI-ready data platforms.",
 };
 
 export default function RootLayout({

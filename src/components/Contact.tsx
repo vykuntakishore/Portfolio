@@ -1,6 +1,5 @@
 import {
   Mail,
-  Phone,
   MapPin,
   ArrowUpRight,
 } from "lucide-react";
@@ -45,17 +44,17 @@ export default function Contact() {
                 </span>
 
                 Open to Full-Time Opportunities
+
               </div>
 
               <h2 className="mt-7 max-w-2xl text-3xl font-bold leading-tight text-white md:text-5xl">
-                Let&apos;s turn data into reliable systems and useful insights.
+                Let&apos;s build reliable data systems that people can trust.
               </h2>
 
               <p className="mt-6 max-w-xl text-base leading-8 text-zinc-400 md:text-lg">
-                I&apos;m open to full-time Data Engineer and Data Analyst
-                opportunities involving Snowflake, Databricks, AWS, dbt,
-                PySpark, SQL, cloud data platforms, analytics, and scalable
-                data pipelines.
+                I&apos;m open to Data Engineer and Data Analyst opportunities
+                involving Databricks, PySpark, Delta Lake, Azure, SQL,
+                analytics, AI-ready datasets, and scalable data pipelines.
               </p>
 
               {/* CTA */}
@@ -76,7 +75,7 @@ export default function Contact() {
                 </a>
 
                 <a
-                  href="https://www.linkedin.com/in/vykunta-kishore-67ba79402"
+                  href="https://www.linkedin.com/in/vykuntakishore-a-67ba79402"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 font-medium text-zinc-300 transition duration-300 hover:border-blue-400/30 hover:bg-blue-400/[0.05] hover:text-white"
@@ -97,7 +96,7 @@ export default function Contact() {
                 <div className="mt-4 flex gap-3">
 
                   <a
-                    href="https://www.linkedin.com/in/vykunta-kishore-67ba79402"
+                    href="https://www.linkedin.com/in/vykuntakishore-a-67ba79402"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="LinkedIn"
@@ -115,7 +114,7 @@ export default function Contact() {
                   </a>
 
                   <a
-                    href="https://github.com/harikishoreabbina"
+                    href="https://github.com/vykuntakishore"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="GitHub"
@@ -143,6 +142,7 @@ export default function Contact() {
                   </div>
 
                   <div>
+
                     <p className="text-xs uppercase tracking-[0.18em] text-zinc-600">
                       Location
                     </p>
@@ -150,6 +150,7 @@ export default function Contact() {
                     <p className="mt-1 text-lg font-medium text-white">
                       Chicago, IL
                     </p>
+
                   </div>
 
                 </div>
@@ -184,41 +185,33 @@ export default function Contact() {
 
               </div>
 
-              {/* Phone */}
+              {/* Focus */}
               <div className="group rounded-2xl border border-white/10 bg-black/20 p-5 transition duration-300 hover:border-purple-400/20 hover:bg-white/[0.025]">
 
-                <div className="flex items-center gap-4">
+                <p className="text-xs uppercase tracking-[0.18em] text-zinc-600">
+                  Current Focus
+                </p>
 
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-purple-400/15 bg-purple-400/[0.05] text-purple-300">
-                    <Phone size={21} />
-                  </div>
+                <p className="mt-2 text-base font-medium leading-7 text-white">
+                  Databricks · PySpark · Delta Lake · Azure
+                </p>
 
-                  <div>
-
-                    <p className="text-xs uppercase tracking-[0.18em] text-zinc-600">
-                      Phone
-                    </p>
-
-                    <a
-                      href="tel:+18565260810"
-                      className="mt-1 block text-lg font-medium text-white transition hover:text-purple-300"
-                    >
-                      +1 (856) 526-0810
-                    </a>
-
-                  </div>
-
-                </div>
+                <p className="mt-2 text-sm leading-6 text-zinc-500">
+                  Lakehouse engineering, incremental pipelines, data quality,
+                  analytics, and AI-ready datasets.
+                </p>
 
               </div>
 
               {/* Closing Message */}
               <div className="rounded-2xl border border-dashed border-white/10 bg-white/[0.015] p-5">
+
                 <p className="text-sm leading-6 text-zinc-500">
                   Have a Data Engineering or Data Analytics opportunity,
                   or want to discuss a project? Feel free to reach out
                   through email or LinkedIn.
                 </p>
+
               </div>
 
             </div>

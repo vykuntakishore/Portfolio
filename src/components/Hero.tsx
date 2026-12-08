@@ -57,6 +57,7 @@ export default function Hero() {
 
           {/* Roles */}
           <div className="mt-8 flex flex-wrap gap-2 sm:gap-3">
+
             {[
               "DATA ENGINEER",
               "DATA ANALYST",
@@ -68,28 +69,33 @@ export default function Hero() {
                 {role}
               </span>
             ))}
+
           </div>
 
           {/* Description */}
           <p className="mt-8 max-w-2xl text-base leading-7 text-zinc-400 md:text-lg md:leading-8">
-            I design and build reliable ETL/ELT pipelines and cloud data
-            solutions using Snowflake, dbt, AWS, SQL, and Python, transforming
-            raw enterprise data into secure, analytics-ready datasets.
+            I build reliable data pipelines and analytics-ready platforms
+            using Databricks, PySpark, Delta Lake, and Azure, turning raw
+            enterprise data into trusted datasets for reporting, analytics,
+            and AI/ML workloads.
           </p>
 
           {/* Availability */}
           <div className="mt-7 inline-flex max-w-full items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-4 py-2 text-sm font-medium text-emerald-300 backdrop-blur-sm">
+
             <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-400" />
 
             <span>
               Open to Full-Time Opportunities
             </span>
+
           </div>
 
           {/* Contact */}
           <div className="mt-8 flex flex-col gap-4 text-base text-zinc-200 md:flex-row md:flex-wrap md:gap-8 md:text-lg">
 
             <div className="flex items-center gap-3">
+
               <MapPin
                 size={22}
                 className="shrink-0 text-zinc-300"
@@ -98,9 +104,11 @@ export default function Hero() {
               <span>
                 Chicago, IL
               </span>
+
             </div>
 
             <div className="flex min-w-0 items-center gap-3">
+
               <Mail
                 size={22}
                 className="shrink-0 text-zinc-300"
@@ -112,9 +120,11 @@ export default function Hero() {
               >
                 vykuntakishore@gmail.com
               </a>
+
             </div>
 
             <div className="flex items-center gap-3">
+
               <Phone
                 size={22}
                 className="shrink-0 text-zinc-300"
@@ -126,6 +136,7 @@ export default function Hero() {
               >
                 +1 (856) 526-0810
               </a>
+
             </div>
 
           </div>
@@ -158,7 +169,7 @@ export default function Hero() {
           <div className="mt-9 flex items-center gap-7 text-zinc-300">
 
             <a
-              href="https://www.linkedin.com/in/vykunta-kishore-67ba79402"
+              href="https://www.linkedin.com/in/vykuntakishore-a-67ba79402"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -176,7 +187,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="https://github.com/harikishoreabbina"
+              href="https://github.com/vykuntakishore"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -194,10 +205,13 @@ export default function Hero() {
 
           <div className="photo-wing-accent" />
 
+          {/* Glow */}
           <div className="absolute -inset-10 rounded-[3.5rem] bg-gradient-to-br from-blue-500/15 via-transparent to-purple-500/20 blur-3xl" />
 
+          {/* Outer Frame */}
           <div className="absolute -inset-4 rounded-[3.2rem] border border-blue-400/[0.08]" />
 
+          {/* Image */}
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[3rem] border border-white/[0.08] bg-black/20 shadow-2xl">
 
             <Image

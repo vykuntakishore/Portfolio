@@ -5,101 +5,134 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    company: "Fifth Third Bank",
+    company: "Koantek",
     role: "Data Engineer",
-    period: "Jan 2025 – Present",
-    location: "Chicago, Illinois",
+    period: "Jun 2025 – Present",
+    location: "Illinois, United States · Remote",
     dotClass: "bg-blue-400",
-    logo: "/fifth-third-logo.png",
+    logo: "/koantek-logo.png",
 
     bullets: [
-      "Designed enterprise-scale ETL/ELT pipelines to move on-premises warehouse data into AWS S3 and Snowflake using dbt Core, SQL, and Python, improving end-to-end data availability by 28%.",
+      "Built Azure Databricks and Azure Synapse pipelines on ADLS Gen2 that bring 15+ enterprise source feeds into analytics-ready and AI/ML-ready datasets.",
 
-      "Implemented Medallion Architecture with Bronze, Silver, and Gold layers in Snowflake, improving maintainability, traceability, and organization of enterprise data products.",
+      "Reduced unnecessary full-data reprocessing by about 30% by moving recurring pipelines to incremental loads using PySpark and Delta Lake.",
 
-      "Built modular dbt Core models using macros, seeds, tests, documentation, and incremental workflows, reducing duplicated transformation logic by 35% and Snowflake compute usage by 25%.",
+      "Built reusable, feature-ready datasets for AI/ML teams by combining multiple sources and applying business rules in PySpark.",
 
-      "Applied Snowflake governance and access controls including RBAC, RLAC, secure views, and masking policies to provide secure and compliant downstream access.",
+      "Reduced downstream data issues by adding 15+ automated data-quality checks for nulls, duplicates, schema changes, and record counts before data reached analytics and ML users.",
 
-      "Built Git-based CI/CD pipelines using GitHub Actions and Azure DevOps to automate validation, testing, and deployment of dbt models and Snowflake SQL objects.",
+      "Cut Databricks deployment time from roughly half a day to under 30 minutes by automating validation and releases with Azure DevOps CI/CD.",
     ],
 
     skills: [
-      "Snowflake",
-      "dbt Core",
-      "AWS S3",
-      "SQL",
-      "Python",
-      "Medallion Architecture",
-      "RBAC",
-      "RLAC",
-      "GitHub Actions",
+      "Azure Databricks",
+      "PySpark",
+      "Delta Lake",
+      "ADLS Gen2",
+      "Azure Synapse",
       "Azure DevOps",
+      "CI/CD",
+      "Data Quality",
+      "AI / ML Datasets",
+    ],
+  },
+
+  {
+    company: "EXL",
+    role: "Data Analyst",
+    period: "Sep 2024 – Mar 2025",
+    location: "Glassboro, New Jersey · Remote",
+    dotClass: "bg-cyan-400",
+    logo: "/exl-logo.png",
+
+    bullets: [
+      "Reduced weekly client report preparation from 2 days to under 4 hours by building reusable Databricks SQL workflows that cleaned, joined, and summarized data from 3 source tables.",
+
+      "Delivered 6 Power BI dashboards used by 40+ client managers with star-schema models, DAX week-over-week measures, and row-level security by region.",
+
+      "Improved dashboard refresh reliability to 98% on-time delivery by building curated reporting tables in Azure Databricks on ADLS.",
+
+      "Supported daily reporting and resolved 15+ ad hoc requests per month by monitoring Azure Data Factory loads and coordinating fixes with engineering and BI teams.",
+    ],
+
+    skills: [
+      "Databricks SQL",
+      "Power BI",
+      "DAX",
+      "Star Schema",
+      "Azure Data Factory",
+      "ADLS",
+      "Row-Level Security",
+      "Reporting",
     ],
   },
 
   {
     company: "LTIMindtree",
-    role: "Data Analyst Intern",
-    period: "Jan 2023 – Jul 2023",
-    location: "Hyderabad, India",
+    role: "Data Analyst",
+    period: "Feb 2022 – Jul 2023",
+    location: "Hyderabad, Telangana, India · On-site",
     dotClass: "bg-purple-400",
     logo: "/ltimindtree-logo.png",
 
     bullets: [
-      "Cleaned and analyzed multi-source datasets using SQL, Python, and Excel, improving data accuracy by 30% and supporting business decision-making.",
+      "Collected, cleaned, and transformed large datasets using SQL, Python, PySpark, and Spark SQL for analytics and reporting.",
 
-      "Built Power BI dashboards for KPIs and operational metrics, reducing manual reporting effort by 40%.",
+      "Built Apache Spark ETL workflows that consolidated data from multiple source systems into centralized reporting datasets.",
 
-      "Built ETL workflows that consolidated data from 10+ source systems into centralized reporting datasets and reduced reporting discrepancies by 25% through data profiling and quality validation.",
+      "Developed and maintained 10+ Power BI dashboards for business KPIs and operational metrics, reducing manual reporting effort by 40%.",
     ],
 
     skills: [
-      "SQL",
       "Python",
-      "Excel",
+      "SQL",
+      "PySpark",
+      "Spark SQL",
+      "Apache Spark",
       "Power BI",
       "ETL",
-      "Data Profiling",
-      "Data Quality",
     ],
   },
 
   {
-    company: "Aadhya Skills",
+    company: "Aadhyaa Skills Research and Development",
     role: "Summer Intern",
     period: "Jun 2021 – Jul 2021",
-    location: "Tadepalli, India",
+    location: "Chennai, Tamil Nadu, India · Hybrid",
     dotClass: "bg-zinc-500",
     logo: "/aadhya-logo.jpeg",
 
     bullets: [
-      "Developed NI LabVIEW applications and Virtual Instruments for sensor data acquisition, calibration, data logging, and real-time monitoring using NI DAQ hardware.",
+      "Worked with NI LabVIEW for sensor data acquisition, monitoring, automation, and data logging using NI DAQ hardware.",
 
-      "Performed signal conditioning, sensor validation, and calibration testing to improve the accuracy and reliability of acquired data.",
+      "Built and tested Virtual Instruments for sensor calibration, signal visualization, validation, and measurement analysis.",
+
+      "Gained exposure to signal conditioning, machine vision, image processing, and basic machine learning concepts.",
     ],
 
     skills: [
       "NI LabVIEW",
       "NI DAQ",
       "Data Acquisition",
+      "Signal Processing",
       "Sensor Validation",
-      "Signal Conditioning",
     ],
   },
 
   {
     company: "Tessolve",
-    role: "Summer Intern",
+    role: "Intern",
     period: "Jun 2021",
-    location: "Tadepalli, India",
+    location: "Tadepalli, Andhra Pradesh, India · Remote",
     dotClass: "bg-zinc-600",
     logo: "/tessolve-logo.png",
 
     bullets: [
       "Completed hands-on training in Embedded Systems, IoT, and Industrial Automation.",
 
-      "Worked with sensor interfacing and data acquisition workflows used in connected-device and industrial automation environments.",
+      "Worked with sensor interfacing, data acquisition, monitoring, and connected-device concepts used in automation systems.",
+
+      "Built an understanding of how hardware, sensors, communication, software, and control systems work together in real-world applications.",
     ],
 
     skills: [
@@ -148,9 +181,9 @@ export default function Experience() {
           </h2>
 
           <p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400 md:text-lg">
-            Experience across enterprise Data Engineering, analytics,
-            ETL/ELT pipelines, Snowflake, cloud data platforms,
-            reporting, data quality, and industrial data acquisition.
+            Experience across Data Engineering, analytics, Databricks,
+            PySpark, Delta Lake, Azure cloud platforms, Power BI,
+            ETL/ELT pipelines, data quality, and AI-ready datasets.
           </p>
         </motion.div>
 
@@ -203,7 +236,7 @@ export default function Experience() {
                   className="group relative overflow-hidden rounded-2xl border border-white/10 bg-[#080b11]/70 p-6 backdrop-blur-sm transition-colors hover:border-white/20 hover:bg-white/[0.035] md:p-8"
                 >
 
-                  {/* Soft Card Glow */}
+                  {/* Soft Glow */}
                   <div className="pointer-events-none absolute -right-20 -top-20 h-52 w-52 rounded-full bg-white/[0.025] blur-3xl" />
 
                   <div className="relative z-10 flex flex-col gap-7 md:flex-row md:items-start md:justify-between">
@@ -237,7 +270,7 @@ export default function Experience() {
 
                     </div>
 
-                    {/* Period */}
+                    {/* Date + Location */}
                     <div className="md:max-w-[250px] md:text-right">
 
                       <p className="text-sm font-medium text-zinc-300">
